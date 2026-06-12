@@ -4,7 +4,7 @@
   ───────────────────────────────────────────────────────────────────────────
   1. Create a repo with the SAME name as your GitHub username (this is the
      special "profile" repo) and add this file as its README.md
-  2. Open Find & Replace (Ctrl+H / Cmd+H) and replace  YOUR_USERNAME  with
+  2. Open Find & Replace (Ctrl+H / Cmd+H) and replace  sakabrahlife-dotcom  with
      your real GitHub username. That single change powers every card below.
   3. (Optional) Tweak the taglines, About Me bullets, tech stack and socials —
      everything optional is clearly marked. The template works as-is.
@@ -16,14 +16,14 @@
 <!-- ╔═════════════════════════ HEADER BANNER ═════════════════════════╗ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=YOUR_USERNAME&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20profile!&descAlignY=58&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=sakabrahlife-dotcom&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20profile!&descAlignY=58&descAlign=50" width="100%" />
 </p>
 
 <!-- ╔═════════════════════════ TYPING ANIMATION ═══════════════════════╗ -->
 <!-- OPTIONAL: edit the lines after "lines=" (separate with semicolons) -->
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/sakabrahlife-dotcom">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Developer;Open+Source+Enthusiast;Lifelong+Learner;Building+things+that+matter" alt="Typing SVG" />
   </a>
 </p>
@@ -31,13 +31,13 @@
 <!-- ╔═════════════════════════ PROFILE BADGES ═════════════════════════╗ -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=58A6FF&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sakabrahlife-dotcom&label=Profile%20Views&color=58A6FF&style=flat-square" alt="Profile Views" />
   &nbsp;
-  <a href="https://github.com/YOUR_USERNAME?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat-square&color=58A6FF&logo=github" alt="Followers" />
+  <a href="https://github.com/sakabrahlife-dotcom?tab=followers">
+    <img src="https://img.shields.io/github/followers/sakabrahlife-dotcom?label=Followers&style=flat-square&color=58A6FF&logo=github" alt="Followers" />
   </a>
   &nbsp;
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
+  <a href="https://github.com/sakabrahlife-dotcom?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-View-58A6FF?style=flat-square&logo=github" alt="Repos" />
   </a>
 </p>
@@ -49,7 +49,7 @@
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> &nbsp;About Me
 
 ```yaml
-name:       YOUR_USERNAME
+name:       sakabrahlife-dotcom
 role:       Software Developer
 focus:      ["Clean code", "Good design", "Solving real problems"]
 currently:  Building & learning something new every day
@@ -90,12 +90,12 @@ fun_fact:   I turn coffee into code ☕ → 💻
 ## 📊 &nbsp;GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" />
-  <img height="180" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sakabrahlife-dotcom&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=sakabrahlife-dotcom&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakabrahlife-dotcom&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
 </p>
 
 <br/>
@@ -107,7 +107,7 @@ fun_fact:   I turn coffee into code ☕ → 💻
 ## 📈 &nbsp;Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=ffffff&area=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sakabrahlife-dotcom&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=ffffff&area=true" width="100%" />
 </p>
 
 <br/>
@@ -150,7 +150,7 @@ fun_fact:   I turn coffee into code ☕ → 💻
 ## 🤝 &nbsp;Connect With Me
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/sakabrahlife-dotcom">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="#">
@@ -174,5 +174,5 @@ fun_fact:   I turn coffee into code ☕ → 💻
 </p>
 
 <p align="center">
-  <i>⭐️ From <a href="https://github.com/YOUR_USERNAME">YOUR_USERNAME</a> — thanks for stopping by!</i>
+  <i>⭐️ From <a href="https://github.com/sakabrahlife-dotcom">sakabrahlife-dotcom</a> — thanks for stopping by!</i>
 </p>
